@@ -1,0 +1,22 @@
+//thunder cline
+remaining tags
+npm 9instralation github github chat 
+es7react
+prettier color
+tailment css
+vs code react effecter
+html play
+brackrt pair color
+<b> -bold tsxts</b>
+<strong>important text</strong>
+<i>italic</i>
+<em>emphasized text</em>
+<mark>Marked text </mark>
+<small>small text</small>
+<del>deleted text </del>
+<ins>inserted text</ins>
+<sub>subscripted text </sub>
+<sup>super script text</sup>
+
+
+

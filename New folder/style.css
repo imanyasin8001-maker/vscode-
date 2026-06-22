@@ -1,0 +1,54 @@
+ body {
+    background-color: #f0f0f0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+  }
+
+  .eyes {
+    display: flex;
+    gap: 60px;
+  }
+  .title {
+    font-size: 28px;
+    font-weight: bold;
+    margin-bottom: 50px;
+    color: #333;
+    margin-bottom: 90px;
+    margin-right: 50px;
+    margin-left: 50px;
+    align-items: center;
+
+  }
+  .eye {
+    width: 100px;
+    height: 100px;
+    background: white;
+    border: 4px solid #000;
+    border-radius: 100px;
+    position: relative;
+    overflow: hidden;
+    animation: blink 4s infinite;
+  }
+
+  .pupil {
+    width: 40px;
+    height: 40px;
+    background: black;
+    border-radius: 50%;
+    position: absolute;
+    top: 30px;
+    left: 30px;
+    transition: 0.3s;
+  }
+
+  /* Blinking animation */
+  @keyframes blink {
+    0%, 90%, 100% {
+      transform: scaleY(1);
+    }
+    95% {
+      transform: scaleY(0.01)
+    }
+}

@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>responsive form</title>
+
+    <link rel="stylesheet" type="text/css" href="fstyle.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+</head>
+<body>
+    <div class="container">
+        <h2>Registration form</h2>
+        <div class="form-container">
+
+            <form>
+                <div class="input-name">
+                    <i class="fa fa-user lock"></i>
+                    <input type="text" placeholder="First name" class="name">
+                    <span>
+                        <i class="fa fa-user lock"></i>
+                        <input type="text" placeholder="Second Name" class="name">
+                    </span>
+                </div>
+                <div class="input-name">
+                    <i class="fa fa-phone Phone"></i>
+                    <input type="number" placeholder="Phone" class="text-name">
+                </div>
+                <div class="input-name">
+                    <i class="fa fa-envelope email"></i>
+                    <input type="email" placeholder="Email" class="text-name">
+                </div>
+                <div class="input-name">
+                    <i class="fa fa-lock lock"></i>
+                    <input type="Password" placeholder="password" class="text-name">
+                </div>
+                 <div class="input-name">
+                    <i class="fa fa-lock lock"></i>
+                    <input type="password" placeholder="Confirm password" class="text-name">
+                </div>
+                <div class="input-name" style="font-size: 20px;"">
+                    <input type="radio" class="radio-button" name="r1">
+                    <lable style="margin-right: 20px;">Male</lable> 
+                    <input type="radio" class="radio-button" name="r1">
+                    <lable>Female</lable>  
+                </div>
+                <div class="input-name">
+                    <select class="country">
+                        <option>Select a country</option>
+                        <option>Pakistan</option>
+                        <option>USA</option>
+                        <option>UK</option>
+                        <option>Saudia Arabia</option>
+                        <option>China</option>
+                        <option>Germany</option>
+                        <option>Hong Kong</option>
+                        <option>Japan</option>
+                        <option>Qatar</option>
+                        <option>Italy</option>
+
+                    </select>
+                    <div class="arrow"></div>
+                </div>
+                <div class="input-name" style="font-size: 15px;">
+                    <input type="checkbox" id="cb" class="check-button">
+                    <label  for="cb" class="check">I accept the terms and condition</label>
+                </div>
+                <div class="input-name" style="font-size: 19px;">
+                    <input type="submit" class="button" value="Register">
+                </div>
+            </form>
+        </div>
+    </div>
+
+</body>
+</html>

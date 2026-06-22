@@ -1,0 +1,61 @@
+*
+{
+    box-sizing: border-box;
+    margin: 0%;
+    padding: 0%;
+
+}
+:root { --overlay: rgba(0,0,0,0.35); }
+
+html, body {
+  height: 100%;
+  margin: 0;
+}
+
+body
+{
+  position: center;
+  display: flex;
+  margin-top: 20vh;
+  min-height: 10vh; 
+  justify-content: center;
+} 
+@media (max-width: 800px) {
+  body { background-attachment: scroll; }
+}
+
+.container {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  text-align: center;
+  padding: 2rem;
+}
+.container
+{
+    display: flex;
+    border: #111 2vh;
+    gap: 2vh;
+}
+.card
+{
+    border: 2px solid #111 ;
+    height: 50vh;
+    width: 30vh;
+    display: flex;              
+    justify-content: center;     
+    align-items: center;
+    border-radius: 5vh;
+    transition: .3s;
+}
+.card:hover{
+    transform: scale(1.2);
+    opacity: 1;
+}
+h2
+{
+  display: flex;
+  position: absolute;
+  text-align: center;
+  color: whitesmoke;
+}

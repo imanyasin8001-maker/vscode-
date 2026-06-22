@@ -1,0 +1,73 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* CHANGED — make body take full height, remove centering */
+body {
+  height: 100vh;
+  width: 100vw;
+  background: #fff;
+}
+
+/* CHANGED — container now fills full page */
+.container {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+/* SAME — each row has border and flex for splits */
+.row {
+  display: flex;
+  border: 2px solid black;
+  border-top: none;
+}
+
+/* SAME — ensure top border visible */
+.row:first-child {
+  border-top: 2px solid black;
+}
+
+/* CHANGED — make each row fill equal vertical space */
+.yellow, .orange, .row .half {
+  flex: 1;
+}
+
+/* CHANGED — give all rows equal height using flex ratio */
+.row {
+  flex: 1;
+}
+
+/* SAME — color definitions */
+.yellow {
+  background-color: #f5c518;
+}
+
+.orange {
+  background-color: #f97d27;
+}
+
+.half {
+  flex: 1;
+  border-left: 2px solid black;
+}
+
+.half:first-child {
+  border-left: none;
+}
+
+.blue {
+  background-color: #6d8db5;
+}
+
+.purple {
+  background-color: #c7b9e8;
+}
+
+.pink {
+  background-color: #f7a8b8;
+}
+

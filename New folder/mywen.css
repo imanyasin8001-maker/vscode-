@@ -1,0 +1,254 @@
+*
+{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Open Sans',sans-serif;
+}
+body
+{
+    height: 300vh;
+    background-color: black;
+    background-size: cover;       /* image covers the whole screen */
+    background-position: center;  /* image stays centered */
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    backdrop-filter: blur(10px);
+    
+    
+}
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    backdrop-filter: blur(10px);
+    background: rgba(0, 0, 0, 0.2);
+    z-index: -1;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+}
+.logo {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    line-height: 1.2;
+}
+
+.name h2 {
+    font-family: "Brush Script MT", cursive;
+    font-size: 40px;
+    color: white;
+}
+
+.name2 h3 {
+    font-family: "Brush Script MT", cursive;
+    font-size: 20px;
+    color: white;
+}
+.logo.name
+{
+    font-family: "Brush Script MT", cursive;
+
+}
+.logo.name2
+{
+    font-size: 1.5rem;
+    font-family: "Brush Script MT", cursive;
+}
+li
+{
+    list-style: none;
+}
+a{
+    text-decoration: none;
+    color: #ffffff;
+    font-size: 1rem;
+}
+a:hover{
+    color: orange;
+}
+links:hover
+{
+    color: #ffcc33;
+}
+header
+{
+    padding: 0 2rem;
+    height: 100vh;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    overflow: hidden;
+    position: relative;
+    
+}
+
+.navbar,
+.hero-text {
+    position: relative;
+    z-index: 1;
+}
+ .navbar{
+    width: 100%;
+    padding: 20px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: rgba(255, 119, 0, 0.961);
+    font-size: 20%;
+    
+ }
+ 
+ .navbar ul {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+.navbar ul li a {
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+    opacity: 0.9;
+    transition: 0.3s;
+    font-size: 15px;
+}
+
+.navbar ul li a:hover {
+    opacity: 1;
+    color: #ffcc33;
+}
+
+/* Get Started Button */
+.btn {
+    background-color: #ffcc33;
+    padding: 8px 16px;
+    border-radius: 25px;
+    color: black !important;
+    font-weight: bold;
+}
+
+/* Center Text */
+.hero-text {
+    position: absolute;
+    top: 50vh;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    color: white;
+}
+
+.hero-text h1 {
+    font-size: 50px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.hero-text p {
+    font-size: 22px;
+    opacity: 0.9;
+}
+.container {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  text-align: center;
+  padding: 2rem;
+  backdrop-filter: blur(10px);
+}
+.container
+{
+    border: #111 2vh;
+    align-items: center; 
+    gap: 2vh;
+    gap: 2vh;
+    margin-top: 20px;
+    padding-bottom: 50px;;
+    backdrop-filter: blur(10px);
+
+}
+.container-title {
+    font-size: 35px;
+    font-weight: bold;
+    color: white;
+    text-shadow: 0 0 10px black;
+    margin-bottom: 20px;
+}
+.precard
+{
+    display: flex;
+    gap: 5px;
+}
+.card
+{
+    border: 2px solid #111 ;
+    height: 50vh;
+    width: 30vh;
+    display: flex;              
+    justify-content: center;     
+    align-items: center;
+    border-radius: 5vh;
+    transition: .3s;
+    background-size: cover;       /* make image fill card */
+    background-position: center;  /* center image */
+    background-repeat: no-repeat;
+    margin-bottom: 10%;
+    box-shadow: 0 0 20px 10px rgba(163, 0, 0, 0.459);
+}
+.card:hover{
+    transform: scale(1.2);
+    opacity: 1;
+    box-shadow: 0 0 20px 10px rgba(20, 20, 20, 1);
+}
+.pick-title{
+    margin-top: 40px;
+    text-align: center;
+    font-size: 32px;
+    font-weight: bold;
+    color: white;
+    text-shadow: 0 0 10px black;
+}
+
+.card a {
+    padding: 10px;
+    background: #eee;
+    border: 1px solid #ccc;
+    text-decoration: none;
+    text-align: center;
+    border-radius: 6px;
+    margin-top: 115%;
+  }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
